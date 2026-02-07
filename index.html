@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Yim</title>
+
+<!-- Ícone Discord -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: #0f0f14;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+  }
+
+  .box {
+    background: #1a1b20;
+    width: 360px;
+    padding: 30px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+  }
+
+  h2 {
+    color: #fff;
+    margin-bottom: 10px;
+  }
+
+  .subtitle {
+    color: #b5b5b5;
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #111216;
+    color: #fff;
+    margin-bottom: 12px;
+    font-size: 15px;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #5865F2;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+
+  button:hover {
+    background: #4752c4;
+  }
+
+  .discord {
+    margin-top: 25px;
+  }
+
+  .discord i {
+    font-size: 42px;
+    color: #5865F2;
+  }
+
+  .discord a {
+    display: block;
+    margin-top: 8px;
+    color: #5865F2;
+    text-decoration: none;
+    font-size: 14px;
+  }
+
+  .discord a:hover {
+    text-decoration: underline;
+  }
+
+  .error {
+    color: #ff4d4d;
+    margin-top: 10px;
+    display: none;
+    font-size: 14px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Login</h2>
+  <div class="subtitle">Entre no servidor pra obter a chave grátis</div>
+
+  <input type="text" id="chave" placeholder="Digite sua chave">
+  <button onclick="verificarChave()">Login</button>
+
+  <div class="error" id="erro">Chave inválida</div>
+
+  <div class="discord">
+    <i class="fa-brands fa-discord"></i>
+    <a href="https://discord.gg/SEULINKAQUI" target="_blank">
+      Aperte aqui para ir pro site
+    </a>
+  </div>
+</div>
+
+<script>
+  function verificarChave() {
+    const chave = document.getElementById("chave").value.trim();
+    const erro = document.getElementById("erro");
+
+    if (chave === "yimfwp") {
+      alert("Login autorizado!");
+      // window.location.href = "painel.html";
+    } else {
+      erro.style.display = "block";
+    }
+  }
+</script>
+
+</body>
+</html>
